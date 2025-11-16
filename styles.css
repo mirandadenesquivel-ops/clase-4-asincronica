@@ -1,0 +1,126 @@
+.caja {
+    background-color:#A5E6BC;
+    width: 300px;
+    height: 300px;
+}
+
+.caja-adentro {
+    background-color:#258547;
+    width: 100px;
+    height: 100px;
+}
+
+ol, ul {
+    font-size: 25px;
+}
+
+ul{
+    list-style-type: square;
+}
+
+ol {
+    list-style-position: inside;
+}
+
+.imagen {
+    width: 200px;
+    height: 200px;
+    opacity: 0.8;
+}
+
+.caja-borde {
+    width: 300px;
+    height: 300px;
+    background-color: #123F22;
+    border-style: dotted;
+    border-width: 10px;
+    border-color: aliceblue;
+}
+
+.titulo {
+    font-family: 'Arial Black', sans-serif;
+    color: #123F22;
+
+}
+
+#titulo {
+    color: yellow;
+}
+
+div p {
+    font-size: 20px;
+    color: blue;
+}
+
+section > .parrafo {
+    color: red;
+    font-size: medium;
+}
+
+h2 + h3 {
+    color: purple;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h3 ~ p {
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+.contenedor-pseudo-clases {
+   font-size: 22px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+a:link {
+    color: green;
+}
+
+a:visited {
+    color: orange;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: blue;
+}
+
+.estructural {
+    color: pink;
+    list-style: none;
+
+}
+
+.estructural li:first-child {
+    color: red;
+}
+
+.estructural li:last-child {
+    color: blue;
+}
+
+.pseudo-elementos::first-letter {
+    font-size: 40px;
+    color: brown;
+}
+
+.unidades{
+    background-color: lightblue;
+    width: 300px;
+}
+
+.unidad-pixel::first-line {
+    font-size: 25px;
+    color: green;
+    background-color: lightgray;
+}
+
+.unidad-porcentaje::first-line {
+    font-size: 150%;
+    font-weight: bold;
+    background-color: lightyellow;
+}
